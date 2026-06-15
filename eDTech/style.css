@@ -1,0 +1,608 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:whitesmoke;
+}
+
+
+.top-bar{
+  background:rgba(255, 166, 0, 0.952);
+  color:rgba(245, 245, 245, 0.959);
+  text-align:center;
+  padding:10px;
+  font-size:14px;
+}
+
+
+.navbar{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 30px;
+}
+
+.logo{
+  width:40px;
+  height:40px;
+  background:rgba(255, 166, 0, 0.952);
+  color:rgba(245, 245, 245, 0.959);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  font-size:20px;
+}
+
+.navbar nav{
+  display:flex;
+  gap:25px;
+}
+
+.navbar nav a{
+  text-decoration:none;
+  color:rgb(68, 68, 68);
+  font-size:14px;
+}
+
+.auth-btns{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.signup{
+  text-decoration:none;
+  color:rgb(68, 68, 68);
+}
+
+.login-btn{
+  background:rgba(255, 166, 0, 0.952);
+  color:rgba(245, 245, 245, 0.959);
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+
+}
+
+.tag{
+  display:inline-block;
+  align-items: center;
+  gap: 10px;
+  background:rgba(245, 245, 245, 0.959);
+  padding:15px 25px;
+  border-radius:10px;
+  font-size:34px;
+  font-weight:700;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+  position: relative;
+}
+
+.flash-icon{
+  width: 50px;
+  height: 50px;
+}
+
+.position{
+    position: absolute;
+    top: -30%;
+    left: -4%;
+}
+
+
+.tag span{
+  color:rgba(255, 166, 0, 0.952);
+}
+
+.hero h1{
+  margin-top:25px;
+  font-size:40px;
+  color:#222;
+}
+
+.hero p{
+  margin-top:15px;
+  color:rgb(134, 133, 133);
+}
+
+.hero-buttons{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+}
+
+.explore-btn{
+  background:rgba(255, 166, 0, 0.952);
+  color:rgba(245, 245, 245, 0.959);
+  border:none;
+  padding:14px 24px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.pricing-btn{
+  background:rgba(245, 245, 245, 0.959);
+  border:1px solid rgba(245, 245, 245, 0.959);
+  padding:14px 24px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+.companies{
+  max-width:1200px;
+  margin:50px auto;
+  background:rgba(245, 245, 245, 0.959);
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  border:1px solid rgba(245, 245, 245, 0.959);
+}
+
+.company{
+  text-align:center;
+  padding:30px;
+  border-right:1px solid rgba(245, 245, 245, 0.959);
+  color:#555;
+  font-weight:600;
+}
+
+.company:last-child{
+  border-right:none;
+}
+
+/* Benefits Section */
+
+.benefits{
+    background:#f7f7f8;
+    padding:60px 0;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Heading */
+
+.heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:35px;
+}
+
+.heading h2{
+    font-size:24px;
+    font-weight:700;
+    color:#262626;
+    margin-bottom:8px;
+}
+
+.heading p{
+    max-width:700px;
+    font-size:13px;
+    line-height:1.6;
+    color:#7a7a7a;
+}
+
+.view-btn{
+    background:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    font-size:12px;
+    cursor:pointer;
+    color:#262626;
+}
+
+/* Grid */
+
+.benefits-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+/* Cards */
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    padding:25px;
+    min-height:150px;
+    position:relative;
+}
+
+.number{
+    display:block;
+    text-align:right;
+    font-size:42px;
+    font-weight:700;
+    color:#262626;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:14px;
+    font-weight:600;
+    color:#262626;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:12px;
+    line-height:1.6;
+    color:#7a7a7a;
+}
+
+/* Arrow */
+
+.arrow{
+    position:absolute;
+    right:20px;
+    bottom:18px;
+    text-decoration:none;
+    color:#ff9500;
+    font-size:18px;
+    font-weight:600;
+}
+
+.arrow{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+
+    width:38px;
+    height:38px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#fcfcfd;
+    border:1px solid #f1f1f3;
+
+    border-radius:8px;
+
+    color:#ff9500;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+.arrow:hover{
+    background:#ff9500;
+    color:#fff;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* ===== CARD ===== */
+
+.course-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+
+  /* FIX 1: smooth hover without jump */
+  transition: box-shadow 0.3s ease;
+  transform: none; /* remove movement */
+}
+
+.course-card:hover {
+  /* FIX 2: only shadow change, no movement */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== IMAGE ===== */
+
+.course-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* ===== INFO ROW ===== */
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.left-info {
+  display: flex;
+  gap: 10px;
+}
+
+.left-info span {
+  background: #f7f7f8;
+  border: 1px solid #ececec;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  color: #555;
+}
+
+.course-info p {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+/* ===== TITLE ===== */
+
+.course-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+/* ===== DESCRIPTION ===== */
+
+.course-card .desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+/* ===== BUTTON ===== */
+
+.course-btn {
+  width: 100%;
+  border: none;
+  background: #f7f7f8;
+  border: 1px solid #ececec;
+  padding: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+
+}
+
+.course-btn:hover {
+  background: #f0f0f0; /* light grey instead of black */
+  color: #222;
+  border-color: #dcdcdc;
+}
+
+/* ===== HEADER ===== */
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+.view-all {
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #ececec;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: #222;
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 991px) {
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-card img {
+    height: 220px;
+  }
+}
+
+/* container */
+.wrapper{
+  padding:60px 10%;
+}
+
+/* section spacing */
+.section{
+  margin-bottom:60px;
+}
+
+/* header */
+.head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+
+.head h2{
+  font-size:28px;
+  margin:0;
+}
+
+.head p{
+  color:#777;
+  font-size:14px;
+  margin-top:6px;
+}
+
+/* grid */
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+/* card */
+.card{
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:12px;
+  padding:20px;
+}
+
+.card .desc{
+  font-size:14px;
+  color:#666;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+/* user row */
+.user-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.user{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.user img{
+  width:40px;
+  height:40px;
+  border-radius:0;
+  object-fit:cover;
+}
+
+.small-btn{
+  border:1px solid #eee;
+  background:#fff;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:12px;
+}
+
+/* outline button */
+.outline-btn{
+  border:1px solid #ddd;
+  background:#fff;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* toggle */
+.toggle{
+  display:flex;
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:8px;
+  padding:5px;
+}
+
+.toggle button{
+  border:none;
+  background:transparent;
+  padding:8px 14px;
+  cursor:pointer;
+}
+
+.toggle .active{
+  background:#ff7a1a;
+  color:#fff;
+  border-radius:6px;
+}
+
+/* pricing card */
+.price-card{
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:12px;
+  padding:30px;
+  text-align:center;
+}
+
+.price-card h1{
+  font-size:40px;
+}
+
+.price-card h1 span{
+  font-size:14px;
+  color:#777;
+}
+
+.price-card ul{
+  list-style:none;
+  padding:0;
+  margin:20px 0;
+}
+
+.price-card ul li{
+  font-size:14px;
+  color:#666;
+  margin-bottom:10px;
+}
+
+/* button */
+.btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  background:#ff7a1a;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* featured card */
+.featured{
+  border:2px solid #ff7a1a;
+}
+
+/* Responsive */
+
+@media (max-width:992px){
+
+    .benefits-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:768px){
+
+    .heading{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .benefits-grid{
+        grid-template-columns:1fr;
+    }
+}
